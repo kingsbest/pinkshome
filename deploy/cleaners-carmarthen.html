@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/assets/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"/vendor/react-18.3.1.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"/vendor/react-dom-18.3.1.min.js"}</script>
 <script src="./support.js"></script>
 <title>Cleaners in Carmarthen | Home &amp; After-Builders Cleaning | Pink's Home</title>
 <meta name="description" content="Cleaners in Carmarthen and nearby villages. Regular home cleaning, exposed beam dusting, after-builders and office cleans. Insured and bilingual. Free quotes.">
@@ -21,6 +22,9 @@
 <meta name="twitter:title" content="Cleaners in Carmarthen | Home &amp; After-Builders Cleaning | Pink's Home">
 <meta name="twitter:description" content="Cleaners in Carmarthen and nearby villages. Regular home cleaning, exposed beam dusting, after-builders and office cleans. Insured and bilingual. Free quotes.">
 <meta name="twitter:image" content="https://pinkshome.co.uk/assets/web/og-default.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Cleaners in Carmarthen","serviceType":"House cleaning","url":"https://pinkshome.co.uk/cleaners-carmarthen","description":"Cleaners in Carmarthen and nearby villages. Regular home cleaning, exposed beam dusting, after-builders and office cleans. Insured and bilingual. Free quotes.","areaServed":["Carmarthen"],"provider":{"@type":"LocalBusiness","@id":"https://pinkshome.co.uk/#business","name":"Pink's Home","telephone":"+447902769352","url":"https://pinkshome.co.uk/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pinkshome.co.uk/"},{"@type":"ListItem","position":2,"name":"Areas","item":"https://pinkshome.co.uk/areas"},{"@type":"ListItem","position":3,"name":"Carmarthen","item":"https://pinkshome.co.uk/cleaners-carmarthen"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you clean exposed beams?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dusting exposed beams, ledges and light fittings is a job we know well. We work up to one storey high."}},{"@type":"Question","name":"How much does a cleaner cost in Carmarthen?","acceptedAnswer":{"@type":"Answer","text":"Regular cleaning is £25 an hour with a two-hour minimum. Deep cleans start from £150 and end of tenancy cleans from £175. We confirm your exact price before you book."}},{"@type":"Question","name":"Do you clean after building work in Carmarthen?","acceptedAnswer":{"@type":"Answer","text":"Yes. We clear plaster dust, paint splatter and debris after renovations and extensions, in town and in the villages."}},{"@type":"Question","name":"Do you cover villages around Carmarthen?","acceptedAnswer":{"@type":"Answer","text":"Yes, most villages within about 20 minutes of town. Send us your postcode if you’re not sure."}},{"@type":"Question","name":"Do your cleaners speak Welsh?","acceptedAnswer":{"@type":"Answer","text":"Yes, we’re a bilingual team. Mae croeso i chi siarad Cymraeg."}}]}</script>
 </head>
 <body>
 <x-dc>
@@ -35,8 +39,15 @@ body{margin:0;background:#F0E8DF;color:#003A55;font-family:'Nunito Sans',sans-se
 a{color:#003A55}
 a:hover{color:#003A55;opacity:.8}
 input,select,textarea,button{font-family:inherit}
+
+details.faq{border-bottom:2px solid #003A55}
+details.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;cursor:pointer}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq h3{margin:0;font-family:'Titan One',sans-serif;font-weight:400;text-transform:uppercase;font-size:18px;line-height:1.25}
+details.faq summary::after{content:'+';flex:none;box-sizing:border-box;width:36px;height:36px;border-radius:999px;border:2px solid #003A55;display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1}
+details.faq[open] summary::after{content:'–';background:#F7A8A8}
+details.faq p{margin:0;padding:0 52px 24px 0;text-wrap:pretty}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you clean exposed beams?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dusting exposed beams, ledges and light fittings is a job we know well. We work up to one storey high."}},{"@type":"Question","name":"Do you clean after building work in Carmarthen?","acceptedAnswer":{"@type":"Answer","text":"Yes. We clear plaster dust, paint splatter and debris after renovations and extensions, in town and in the villages."}},{"@type":"Question","name":"Do you cover villages around Carmarthen?","acceptedAnswer":{"@type":"Answer","text":"Yes, most villages within about 20 minutes of town. Send us your postcode if you’re not sure."}},{"@type":"Question","name":"Do your cleaners speak Welsh?","acceptedAnswer":{"@type":"Answer","text":"Yes, we’re a bilingual team. Mae croeso i chi siarad Cymraeg."}}]}</script>
 </helmet>
 
 <div style="background:#F0E8DF;color:#003A55;font-family:'Nunito Sans',sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden">
@@ -206,17 +217,11 @@ input,select,textarea,button{font-family:inherit}
   <div style="max-width:860px;margin:0 auto">
     <h2 style="margin:0;font-family:'Titan One',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(30px,4.2vw,52px);line-height:1.08;text-wrap:balance;text-align:center;margin-bottom:clamp(32px,4vw,48px)">Good <span style="display:inline-block;background:#F7A8A8;padding:0 .18em;border-radius:10px;transform:rotate(-2deg)">questions</span></h2>
     <div style="border-top:2px solid #003A55">
-      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="3">
-        <div style="border-bottom:2px solid #003A55">
-          <h3 style="margin:0;font:inherit"><button onClick="{{ f.toggle }}" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:transparent;border:0;padding:22px 0;text-align:left;cursor:pointer;color:#003A55;font-family:'Titan One',sans-serif;text-transform:uppercase;font-size:18px;line-height:1.25">
-            <span>{{ f.q }}</span>
-            <span style="flex:none;width:36px;height:36px;border-radius:999px;border:2px solid #003A55;background:{{ f.bg }};display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1">{{ f.sign }}</span>
-          </button></h3>
-          <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
-            <div style="padding:0 52px 24px 0;display:flex;flex-direction:column;gap:10px;align-items:flex-start"><p style="margin:0;text-wrap:pretty">{{ f.a }}</p><sc-if value="{{ f.ph }}" hint-placeholder-val="{{ false }}"><span style="display:inline-block;background:#FFE58A;color:#003A55;border:1px solid #C9A800;border-radius:6px;padding:1px 8px;font-family:'Nunito Sans',sans-serif;font-weight:800;font-size:12px;letter-spacing:.04em;text-transform:uppercase;vertical-align:middle;line-height:1.6">{{ f.ph }}</span></sc-if></div>
-          </sc-if>
-        </div>
-      </sc-for>
+      <details class="faq" open="open"><summary><h3>Can you clean exposed beams?</h3></summary><p>Yes. Dusting exposed beams, ledges and light fittings is a job we know well. We work up to one storey high.</p></details>
+      <details class="faq"><summary><h3>How much does a cleaner cost in Carmarthen?</h3></summary><p>Regular cleaning is £25 an hour with a two-hour minimum. Deep cleans start from £150 and end of tenancy cleans from £175. We confirm your exact price before you book.</p></details>
+      <details class="faq"><summary><h3>Do you clean after building work in Carmarthen?</h3></summary><p>Yes. We clear plaster dust, paint splatter and debris after renovations and extensions, in town and in the villages.</p></details>
+      <details class="faq"><summary><h3>Do you cover villages around Carmarthen?</h3></summary><p>Yes, most villages within about 20 minutes of town. Send us your postcode if you’re not sure.</p></details>
+      <details class="faq"><summary><h3>Do your cleaners speak Welsh?</h3></summary><p>Yes, we’re a bilingual team. Mae croeso i chi siarad Cymraeg.</p></details>
     </div>
   </div>
 </section>
@@ -317,16 +322,10 @@ class Component extends DCLogic {
   componentWillUnmount() { window.removeEventListener('resize', this.onResize); }
   renderVals() {
     const { w, menu, faq, sent } = this.state;
-    const faqs = [
-      ['Can you clean exposed beams?', 'Yes. Dusting exposed beams, ledges and light fittings is a job we know well. We work up to one storey high.', ''],
-      ['Do you clean after building work in Carmarthen?', 'Yes. We clear plaster dust, paint splatter and debris after renovations and extensions, in town and in the villages.', ''],
-      ['Do you cover villages around Carmarthen?', 'Yes, most villages within about 20 minutes of town. Send us your postcode if you’re not sure.', ''],
-      ['Do your cleaners speak Welsh?', 'Yes, we’re a bilingual team. Mae croeso i chi siarad Cymraeg.', '']
-    ].map(([q, a, ph], i) => ({ q, a, ph, open: faq === i, sign: faq === i ? '–' : '+', bg: faq === i ? '#F7A8A8' : 'transparent', toggle: () => this.setState({ faq: faq === i ? -1 : i }) }));
     return {
       isDesktop: w >= 960, isMobile: w < 960, menuVisible: w < 960 && menu,
       toggleMenu: () => this.setState({ menu: !menu }), closeMenu: () => this.setState({ menu: false }),
-      faqs, sent, notSent: !sent,
+      sent, notSent: !sent,
       submit: e => {
         e.preventDefault();
         const data = new URLSearchParams(new FormData(e.target));

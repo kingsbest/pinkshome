@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/assets/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"/vendor/react-18.3.1.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"/vendor/react-dom-18.3.1.min.js"}</script>
 <script src="./support.js"></script>
 <title>Deep Cleaning, Llanelli, Swansea &amp; Carmarthen | Pink's Home</title>
 <meta name="description" content="Deep and one-off house cleaning across Llanelli, Swansea, Carmarthen and Pembrokeshire. Limescale, grease and build-up cleared. From £150. Free quotes.">
@@ -21,6 +22,9 @@
 <meta name="twitter:title" content="Deep Cleaning, Llanelli, Swansea &amp; Carmarthen | Pink's Home">
 <meta name="twitter:description" content="Deep and one-off house cleaning across Llanelli, Swansea, Carmarthen and Pembrokeshire. Limescale, grease and build-up cleared. From £150. Free quotes.">
 <meta name="twitter:image" content="https://pinkshome.co.uk/assets/web/og-default.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Deep & One-Off Cleaning in South-West Wales","serviceType":"Deep & One-Off Cleaning","url":"https://pinkshome.co.uk/deep-cleaning","description":"Deep and one-off house cleaning across Llanelli, Swansea, Carmarthen and Pembrokeshire. Limescale, grease and build-up cleared. From £150. Free quotes.","areaServed":["Carmarthenshire","Swansea","Pembrokeshire"],"provider":{"@type":"LocalBusiness","@id":"https://pinkshome.co.uk/#business","name":"Pink's Home","telephone":"+447902769352","url":"https://pinkshome.co.uk/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://pinkshome.co.uk/"},{"@type":"ListItem","position":2,"name":"Services","item":"https://pinkshome.co.uk/#services"},{"@type":"ListItem","position":3,"name":"Deep cleaning","item":"https://pinkshome.co.uk/deep-cleaning"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you clean exposed beams?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dusting exposed beams, ledges and light fittings is a job we know well, and it can be part of your deep clean. We work up to one storey high."}},{"@type":"Question","name":"What’s the difference between a deep clean and a regular clean?","acceptedAnswer":{"@type":"Answer","text":"A deep clean is a longer visit that gets into the places that build up over time, like limescale, the hob and extractor, and skirting boards. A regular clean keeps it at that standard afterwards."}},{"@type":"Question","name":"How long does a deep clean take?","acceptedAnswer":{"@type":"Answer","text":"About 3 hours for a typical 2-bed home. Bigger homes or heavier build-up take longer, and we’ll tell you when we quote."}},{"@type":"Question","name":"Is the oven included?","acceptedAnswer":{"@type":"Answer","text":"The oven front and hob are. A full inside-the-oven clean is an add-on — just ask when you get your quote."}},{"@type":"Question","name":"Do I need to be home?","acceptedAnswer":{"@type":"Answer","text":"No. Lots of customers leave a key or a key-safe code, and we send photos when we’re done."}},{"@type":"Question","name":"Can I switch to regular cleans afterwards?","acceptedAnswer":{"@type":"Answer","text":"Yes. Most of our regular customers started with a deep clean, and we’ll keep the same cleaner on your home wherever we can."}},{"@type":"Question","name":"What if something’s been missed?","acceptedAnswer":{"@type":"Answer","text":"Tell us within 48 hours and we’ll come back to sort it at no charge."}}]}</script>
 </head>
 <body>
 <x-dc>
@@ -35,8 +39,15 @@ body{margin:0;background:#F0E8DF;color:#003A55;font-family:'Nunito Sans',sans-se
 a{color:#003A55}
 a:hover{color:#003A55;opacity:.8}
 input,select,textarea,button{font-family:inherit}
+
+details.faq{border-bottom:2px solid #003A55}
+details.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;cursor:pointer}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq h3{margin:0;font-family:'Titan One',sans-serif;font-weight:400;text-transform:uppercase;font-size:18px;line-height:1.25}
+details.faq summary::after{content:'+';flex:none;box-sizing:border-box;width:36px;height:36px;border-radius:999px;border:2px solid #003A55;display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1}
+details.faq[open] summary::after{content:'–';background:#F7A8A8}
+details.faq p{margin:0;padding:0 52px 24px 0;text-wrap:pretty}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can you clean exposed beams?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dusting exposed beams, ledges and light fittings is a job we know well, and it can be part of your deep clean. We work up to one storey high."}},{"@type":"Question","name":"What’s the difference between a deep clean and a regular clean?","acceptedAnswer":{"@type":"Answer","text":"A deep clean is a longer visit that gets into the places that build up over time, like limescale, the hob and extractor, and skirting boards. A regular clean keeps it at that standard afterwards."}},{"@type":"Question","name":"How long does a deep clean take?","acceptedAnswer":{"@type":"Answer","text":"About 3 hours for a typical 2-bed home. Bigger homes or heavier build-up take longer, and we’ll tell you when we quote."}},{"@type":"Question","name":"Is the oven included?","acceptedAnswer":{"@type":"Answer","text":"The oven front and hob are. A full inside-the-oven clean is an add-on — just ask when you get your quote."}},{"@type":"Question","name":"Do I need to be home?","acceptedAnswer":{"@type":"Answer","text":"No. Lots of customers leave a key or a key-safe code, and we send photos when we’re done."}},{"@type":"Question","name":"Can I switch to regular cleans afterwards?","acceptedAnswer":{"@type":"Answer","text":"Yes. Most of our regular customers started with a deep clean, and we’ll keep the same cleaner on your home wherever we can."}},{"@type":"Question","name":"What if something’s been missed?","acceptedAnswer":{"@type":"Answer","text":"Tell us within 48 hours and we’ll come back to sort it at no charge."}}]}</script>
 </helmet>
 
 <div style="background:#F0E8DF;color:#003A55;font-family:'Nunito Sans',sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden">
@@ -242,17 +253,13 @@ input,select,textarea,button{font-family:inherit}
   <div style="max-width:860px;margin:0 auto">
     <h2 style="margin:0;font-family:'Titan One',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(30px,4.2vw,52px);line-height:1.08;text-wrap:balance;text-align:center;margin-bottom:clamp(32px,4vw,48px)">Good <span style="display:inline-block;background:#F7A8A8;padding:0 .18em;border-radius:10px;transform:rotate(-2deg)">questions</span></h2>
     <div style="border-top:2px solid #003A55">
-      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="6">
-        <div style="border-bottom:2px solid #003A55">
-          <h3 style="margin:0;font:inherit"><button onClick="{{ f.toggle }}" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:transparent;border:0;padding:22px 0;text-align:left;cursor:pointer;color:#003A55;font-family:'Titan One',sans-serif;text-transform:uppercase;font-size:18px;line-height:1.25">
-            <span>{{ f.q }}</span>
-            <span style="flex:none;width:36px;height:36px;border-radius:999px;border:2px solid #003A55;background:{{ f.bg }};display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1">{{ f.sign }}</span>
-          </button></h3>
-          <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
-            <p style="margin:0;padding:0 52px 24px 0;text-wrap:pretty">{{ f.a }}</p>
-          </sc-if>
-        </div>
-      </sc-for>
+      <details class="faq" open="open"><summary><h3>Can you clean exposed beams?</h3></summary><p>Yes. Dusting exposed beams, ledges and light fittings is a job we know well, and it can be part of your deep clean. We work up to one storey high.</p></details>
+      <details class="faq"><summary><h3>What’s the difference between a deep clean and a regular clean?</h3></summary><p>A deep clean is a longer visit that gets into the places that build up over time, like limescale, the hob and extractor, and skirting boards. A regular clean keeps it at that standard afterwards.</p></details>
+      <details class="faq"><summary><h3>How long does a deep clean take?</h3></summary><p>About 3 hours for a typical 2-bed home. Bigger homes or heavier build-up take longer, and we’ll tell you when we quote.</p></details>
+      <details class="faq"><summary><h3>Is the oven included?</h3></summary><p>The oven front and hob are. A full inside-the-oven clean is an add-on — just ask when you get your quote.</p></details>
+      <details class="faq"><summary><h3>Do I need to be home?</h3></summary><p>No. Lots of customers leave a key or a key-safe code, and we send photos when we’re done.</p></details>
+      <details class="faq"><summary><h3>Can I switch to regular cleans afterwards?</h3></summary><p>Yes. Most of our regular customers started with a deep clean, and we’ll keep the same cleaner on your home wherever we can.</p></details>
+      <details class="faq"><summary><h3>What if something’s been missed?</h3></summary><p>Tell us within 48 hours and we’ll come back to sort it at no charge.</p></details>
     </div>
   </div>
 </section>
@@ -350,19 +357,10 @@ class Component extends DCLogic {
   componentWillUnmount() { window.removeEventListener('resize', this.onResize); }
   renderVals() {
     const { w, menu, faq, sent } = this.state;
-    const faqs = [
-      ['Can you clean exposed beams?', 'Yes. Dusting exposed beams, ledges and light fittings is a job we know well, and it can be part of your deep clean. We work up to one storey high.'],
-      ['What’s the difference between a deep clean and a regular clean?', 'A deep clean is a longer visit that gets into the places that build up over time, like limescale, the hob and extractor, and skirting boards. A regular clean keeps it at that standard afterwards.'],
-      ['How long does a deep clean take?', 'About 3 hours for a typical 2-bed home. Bigger homes or heavier build-up take longer, and we’ll tell you when we quote.'],
-      ['Is the oven included?', 'The oven front and hob are. A full inside-the-oven clean is an add-on — just ask when you get your quote.'],
-      ['Do I need to be home?', 'No. Lots of customers leave a key or a key-safe code, and we send photos when we’re done.'],
-      ['Can I switch to regular cleans afterwards?', 'Yes. Most of our regular customers started with a deep clean, and we’ll keep the same cleaner on your home wherever we can.'],
-      ['What if something’s been missed?', 'Tell us within 48 hours and we’ll come back to sort it at no charge.']
-    ].map(([q, a], i) => ({ q, a, open: faq === i, sign: faq === i ? '–' : '+', bg: faq === i ? '#F7A8A8' : 'transparent', toggle: () => this.setState({ faq: faq === i ? -1 : i }) }));
     return {
       isDesktop: w >= 960, isMobile: w < 960, menuVisible: w < 960 && menu,
       toggleMenu: () => this.setState({ menu: !menu }), closeMenu: () => this.setState({ menu: false }),
-      faqs, sent, notSent: !sent,
+      sent, notSent: !sent,
       submit: e => {
         e.preventDefault();
         const data = new URLSearchParams(new FormData(e.target));

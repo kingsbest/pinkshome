@@ -1,11 +1,12 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-GB">
 <head>
 <meta charset="utf-8">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" href="/assets/favicon-192.png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"/vendor/react-18.3.1.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"/vendor/react-dom-18.3.1.min.js"}</script>
 <script src="./support.js"></script>
 <title>Mould Removal &amp; Treatment, Swansea &amp; Carmarthenshire | Pink's Home</title>
 <meta name="description" content="Black mould cleaned and treated across Swansea, Carmarthenshire and Pembrokeshire. Thorough, safe, with advice on preventing regrowth. Free quotes.">
@@ -21,6 +22,8 @@
 <meta name="twitter:title" content="Mould Removal &amp; Treatment, Swansea &amp; Carmarthenshire | Pink's Home">
 <meta name="twitter:description" content="Black mould cleaned and treated across Swansea, Carmarthenshire and Pembrokeshire. Thorough, safe, with advice on preventing regrowth. Free quotes.">
 <meta name="twitter:image" content="https://pinkshome.co.uk/assets/web/og-default.jpg">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Mould & Damp Cleaning in South-West Wales","serviceType":"Mould & Damp Cleaning","url":"https://pinkshome.co.uk/mould-and-damp-cleaning","description":"Black mould cleaned and treated across Swansea, Carmarthenshire and Pembrokeshire. Thorough, safe, with advice on preventing regrowth. Free quotes.","areaServed":["Carmarthenshire","Swansea","Pembrokeshire"],"provider":{"@type":"LocalBusiness","@id":"https://pinkshome.co.uk/#business","name":"Pink's Home","telephone":"+447902769352","url":"https://pinkshome.co.uk/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What causes black mould?","acceptedAnswer":{"@type":"Answer","text":"Usually condensation and poor ventilation — warm, damp air with nowhere to escape, settling on cooler surfaces like walls, ceilings and around windows."}},{"@type":"Question","name":"Will the mould come back?","acceptedAnswer":{"@type":"Answer","text":"We clean, treat and advise, but whether it returns depends on fixing the cause. If it’s condensation, better ventilation and heating habits make the difference, and we’ll talk you through it."}},{"@type":"Question","name":"Is black mould harmful?","acceptedAnswer":{"@type":"Answer","text":"It can affect breathing, particularly for children, older people and anyone with asthma or a respiratory condition, which is why it’s worth dealing with rather than living alongside."}},{"@type":"Question","name":"Do you fix the underlying damp?","acceptedAnswer":{"@type":"Answer","text":"We clean and treat the mould on the surface. If the cause is structural or rising damp, that needs a damp-proofing specialist, and we’ll point you that way rather than papering over it."}},{"@type":"Question","name":"I’m a landlord — do I have to deal with mould?","acceptedAnswer":{"@type":"Answer","text":"Yes. Damp and mould are covered by Awaab’s Law and the Renters’ Rights Act, and tenants are within their rights to expect it sorted. We can help you turn it around quickly with photo evidence."}},{"@type":"Question","name":"What products do you use, and are they safe around pets and children?","acceptedAnswer":{"@type":"Answer","text":"Anti-mould treatments that are safe around children and pets, with HEPA-standard cleaning where needed."}}]}</script>
 </head>
 <body>
 <x-dc>
@@ -35,8 +38,15 @@ body{margin:0;background:#F0E8DF;color:#003A55;font-family:'Nunito Sans',sans-se
 a{color:#003A55}
 a:hover{color:#003A55;opacity:.8}
 input,select,textarea,button{font-family:inherit}
+
+details.faq{border-bottom:2px solid #003A55}
+details.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;cursor:pointer}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq h3{margin:0;font-family:'Titan One',sans-serif;font-weight:400;text-transform:uppercase;font-size:18px;line-height:1.25}
+details.faq summary::after{content:'+';flex:none;box-sizing:border-box;width:36px;height:36px;border-radius:999px;border:2px solid #003A55;display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1}
+details.faq[open] summary::after{content:'–';background:#F7A8A8}
+details.faq p{margin:0;padding:0 52px 24px 0;text-wrap:pretty}
 </style>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What causes black mould?","acceptedAnswer":{"@type":"Answer","text":"Usually condensation and poor ventilation — warm, damp air with nowhere to escape, settling on cooler surfaces like walls, ceilings and around windows."}},{"@type":"Question","name":"Will the mould come back?","acceptedAnswer":{"@type":"Answer","text":"We clean, treat and advise, but whether it returns depends on fixing the cause. If it’s condensation, better ventilation and heating habits make the difference, and we’ll talk you through it."}},{"@type":"Question","name":"Is black mould harmful?","acceptedAnswer":{"@type":"Answer","text":"It can affect breathing, particularly for children, older people and anyone with asthma or a respiratory condition, which is why it’s worth dealing with rather than living alongside."}},{"@type":"Question","name":"Do you fix the underlying damp?","acceptedAnswer":{"@type":"Answer","text":"We clean and treat the mould on the surface. If the cause is structural or rising damp, that needs a damp-proofing specialist, and we’ll point you that way rather than papering over it."}},{"@type":"Question","name":"I’m a landlord — do I have to deal with mould?","acceptedAnswer":{"@type":"Answer","text":"Yes. Damp and mould are covered by Awaab’s Law and the Renters’ Rights Act, and tenants are within their rights to expect it sorted. We can help you turn it around quickly with photo evidence."}},{"@type":"Question","name":"What products do you use, and are they safe around pets and children?","acceptedAnswer":{"@type":"Answer","text":"Anti-mould treatments that are safe around children and pets, with HEPA-standard cleaning where needed."}}]}</script>
 </helmet>
 
 <div style="background:#F0E8DF;color:#003A55;font-family:'Nunito Sans',sans-serif;font-size:17px;line-height:1.55;overflow-x:hidden">
@@ -174,17 +184,12 @@ input,select,textarea,button{font-family:inherit}
   <div style="max-width:860px;margin:0 auto">
     <h2 style="margin:0;font-family:'Titan One',sans-serif;font-weight:400;text-transform:uppercase;font-size:clamp(30px,4.2vw,52px);line-height:1.08;text-wrap:balance;text-align:center;margin-bottom:clamp(32px,4vw,48px)">Good <span style="display:inline-block;background:#F7A8A8;padding:0 .18em;border-radius:10px;transform:rotate(-2deg)">questions</span></h2>
     <div style="border-top:2px solid #003A55">
-      <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="6">
-        <div style="border-bottom:2px solid #003A55">
-          <button onClick="{{ f.toggle }}" style="width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:transparent;border:0;padding:22px 0;text-align:left;cursor:pointer;color:#003A55;font-family:'Titan One',sans-serif;text-transform:uppercase;font-size:18px;line-height:1.25">
-            <span>{{ f.q }}</span>
-            <span style="flex:none;width:36px;height:36px;border-radius:999px;border:2px solid #003A55;background:{{ f.bg }};display:flex;align-items:center;justify-content:center;font-size:20px;line-height:1">{{ f.sign }}</span>
-          </button>
-          <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
-            <p style="margin:0;padding:0 52px 24px 0;text-wrap:pretty">{{ f.a }}</p>
-          </sc-if>
-        </div>
-      </sc-for>
+      <details class="faq" open="open"><summary><h3>What causes black mould?</h3></summary><p>Usually condensation and poor ventilation — warm, damp air with nowhere to escape, settling on cooler surfaces like walls, ceilings and around windows.</p></details>
+      <details class="faq"><summary><h3>Will the mould come back?</h3></summary><p>We clean, treat and advise, but whether it returns depends on fixing the cause. If it’s condensation, better ventilation and heating habits make the difference, and we’ll talk you through it.</p></details>
+      <details class="faq"><summary><h3>Is black mould harmful?</h3></summary><p>It can affect breathing, particularly for children, older people and anyone with asthma or a respiratory condition, which is why it’s worth dealing with rather than living alongside.</p></details>
+      <details class="faq"><summary><h3>Do you fix the underlying damp?</h3></summary><p>We clean and treat the mould on the surface. If the cause is structural or rising damp, that needs a damp-proofing specialist, and we’ll point you that way rather than papering over it.</p></details>
+      <details class="faq"><summary><h3>I’m a landlord — do I have to deal with mould?</h3></summary><p>Yes. Damp and mould are covered by Awaab’s Law and the Renters’ Rights Act, and tenants are within their rights to expect it sorted. We can help you turn it around quickly with photo evidence.</p></details>
+      <details class="faq"><summary><h3>What products do you use, and are they safe around pets and children?</h3></summary><p>Anti-mould treatments that are safe around children and pets, with HEPA-standard cleaning where needed.</p></details>
     </div>
   </div>
 </section>
@@ -282,18 +287,10 @@ class Component extends DCLogic {
   componentWillUnmount() { window.removeEventListener('resize', this.onResize); }
   renderVals() {
     const { w, menu, faq, sent } = this.state;
-    const faqs = [
-      ['What causes black mould?', 'Usually condensation and poor ventilation — warm, damp air with nowhere to escape, settling on cooler surfaces like walls, ceilings and around windows.'],
-      ['Will the mould come back?', 'We clean, treat and advise, but whether it returns depends on fixing the cause. If it’s condensation, better ventilation and heating habits make the difference, and we’ll talk you through it.'],
-      ['Is black mould harmful?', 'It can affect breathing, particularly for children, older people and anyone with asthma or a respiratory condition, which is why it’s worth dealing with rather than living alongside.'],
-      ['Do you fix the underlying damp?', 'We clean and treat the mould on the surface. If the cause is structural or rising damp, that needs a damp-proofing specialist, and we’ll point you that way rather than papering over it.'],
-      ['I’m a landlord — do I have to deal with mould?', 'Yes. Damp and mould are covered by Awaab’s Law and the Renters’ Rights Act, and tenants are within their rights to expect it sorted. We can help you turn it around quickly with photo evidence.'],
-      ['What products do you use, and are they safe around pets and children?', 'Anti-mould treatments that are safe around children and pets, with HEPA-standard cleaning where needed.']
-    ].map(([q, a], i) => ({ q, a, open: faq === i, sign: faq === i ? '–' : '+', bg: faq === i ? '#F7A8A8' : 'transparent', toggle: () => this.setState({ faq: faq === i ? -1 : i }) }));
     return {
       isDesktop: w >= 960, isMobile: w < 960, menuVisible: w < 960 && menu,
       toggleMenu: () => this.setState({ menu: !menu }), closeMenu: () => this.setState({ menu: false }),
-      faqs, sent, notSent: !sent,
+      sent, notSent: !sent,
       submit: e => {
         e.preventDefault();
         const data = new URLSearchParams(new FormData(e.target));
