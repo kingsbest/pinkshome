@@ -524,7 +524,7 @@ class Component extends DCLogic {
   state = { w: typeof window !== 'undefined' ? window.innerWidth : 1280, menu: false, cat: 'homes', job: 0, rev: 0, faq: 0, sent: false };
   videoRef = React.createRef();
   componentDidMount() {
-    this.loadVideo = () => { const el = this.videoRef.current; const c = navigator.connection; if (!el || el.getAttribute('src') || (c && c.saveData) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false; el.preload = 'auto'; el.src = window.innerWidth < 768 ? 'uploads/hero-mobile.mp4' : 'uploads/hero.mp4'; el.load(); return true; };
+    this.loadVideo = () => { const el = this.videoRef.current; if (!el || el.getAttribute('src')) return false; el.muted = true; ['muted', 'playsinline', 'webkit-playsinline', 'autoplay'].forEach(n => el.setAttribute(n, '')); el.preload = 'auto'; el.src = window.innerWidth < 768 ? 'uploads/hero-mobile.mp4' : 'uploads/hero.mp4'; el.load(); return true; };
     this.onResize = () => { this.setState({ w: window.innerWidth }); if (this.loadVideo()) this.tryPlay(); };
     window.addEventListener('resize', this.onResize);
     const v = this.videoRef.current;
@@ -533,7 +533,7 @@ class Component extends DCLogic {
     this.loadVideo();
     this.tryPlay();
     this.retry = setTimeout(this.tryPlay, 600);
-    ['pointerdown', 'scroll', 'keydown', 'touchstart'].forEach(ev => window.addEventListener(ev, this.tryPlay, { once: true, passive: true }));
+    ['pointerdown', 'scroll', 'keydown', 'touchstart', 'touchend', 'click'].forEach(ev => window.addEventListener(ev, this.tryPlay, { once: true, passive: true }));
   }
   componentWillUnmount() { window.removeEventListener('resize', this.onResize); clearTimeout(this.retry); }
   renderVals() {
