@@ -64,9 +64,13 @@ input,select,textarea,button{font-family:inherit}
 
 /* The bar starts at the bottom of the first screen, scrolls up with the page, then sticks to the top */
 .site-bar{border-top:2px solid #003A55}
-.bar-call{padding:0 11px}
-@media (max-width:1199px){.bar-number{display:none}}
-@media (min-width:1200px){.bar-call{padding:0 16px}}
+.bar-contact{display:flex;align-items:stretch;flex:none;height:44px;border:2px solid #003A55;border-radius:999px;overflow:hidden;background:#F7A8A8}
+.bar-contact a{display:flex;align-items:center;text-decoration:none;color:#003A55}
+.bar-contact .bar-wa{width:46px;justify-content:center;background:#128C4B}
+.bar-contact .bar-tel{gap:.3em;padding:0 13px 0 10px;font-size:15px;letter-spacing:0;line-height:1.1;white-space:nowrap}
+.bar-contact a:focus-visible{outline:3px solid #003A55;outline-offset:-5px}
+@media (max-width:479px){.bar-logo{width:clamp(96px,calc(100vw - 280px),170px)!important}}
+@media (max-width:429px){.bar-logo{width:clamp(96px,calc(100vw - 220px),170px)!important}.bar-contact .bar-tel{flex-direction:column;align-items:flex-start;justify-content:center;gap:0;font-size:14px;padding:0 12px 0 8px}}
 
 details.faq{border-bottom:2px solid #003A55}
 details.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:22px 0;cursor:pointer}
@@ -99,7 +103,7 @@ details.faq p{margin:0;padding:0 52px 24px 0;text-wrap:pretty}
 <!-- HEADER -->
 <header class="site-bar" data-screen-label="Header" style="position:sticky;top:0;z-index:50;background:#F0E8DF;border-bottom:2px solid #003A55">
   <div style="max-width:1320px;margin:0 auto;padding:8px clamp(16px,3vw,32px);display:flex;align-items:center;justify-content:space-between;gap:12px">
-    <a href="/" aria-label="Pink's Home" style="display:block;flex:none;width:clamp(120px,max(20vw,min(170px,100vw - 210px)),250px);height:clamp(44px,5vw,60px);padding:2px 0">
+    <a class="bar-logo" href="/" aria-label="Pink's Home" style="display:block;flex:none;width:clamp(170px,17vw,250px);height:clamp(44px,5vw,60px);padding:2px 0">
       <img src="assets/pinks-home-services-logo.png" alt="Pink's Home Services" style="display:block;width:100%;height:100%;object-fit:contain;object-position:left center">
     </a>
     <div style="display:flex;align-items:center;justify-content:flex-end;gap:clamp(18px,2.4vw,32px);font-family:'Titan One',sans-serif;text-transform:uppercase;font-size:15px;letter-spacing:.03em">
@@ -112,13 +116,19 @@ details.faq p{margin:0;padding:0 52px 24px 0;text-wrap:pretty}
           <a href="#reviews" style="text-decoration:none">Reviews</a>
         </nav>
         <div style="display:flex;align-items:center;gap:10px">
-          <a class="bar-call" href="tel:07902769352" aria-label="Call Pink's Home on 07902 769352" style="min-width: 44px; height: 44px; gap: 8px; color: #003A55; text-decoration: none; font-size: 14px; white-space: nowrap; border-radius: 999px; border: 2px solid #003A55; display: flex; align-items: center; justify-content: center; flex: none; border-width: 1px" style-hover="background:#F7A8A8;opacity:1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#003A55" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"></path></svg><span class="bar-number">07902 769352</span></a>
+          <div class="bar-contact">
+            <a class="bar-wa" href="https://wa.me/447902769352?text=Hi%20Pink%27s%20Home%2C%20I%27d%20like%20a%20quote%20for%20" aria-label="WhatsApp Pink's Home for a quote"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg></a>
+            <a class="bar-tel" href="tel:07902769352" aria-label="Call Pink's Home on 07902 769352"><span>07902</span> <span>769352</span></a>
+          </div>
           <a href="#quote" style="background: #F7A8A8; color: #003A55; text-decoration: none; border-radius: 999px; padding: 11px 20px; white-space: nowrap; font-size: 14px; border: 2px solid #003A55; border-width: 1px" style-hover="background:#003A55;color:#F7A8A8;opacity:1">Get a quote!</a>
         </div>
       </sc-if>
       <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
         <div style="display:flex;align-items:center;gap:10px">
-          <a href="tel:07902769352" aria-label="Call Pink's Home on 07902 769352" style="height:44px;padding:0 16px 0 12px;gap:7px;border-radius:999px;border:2px solid #003A55;background:#F7A8A8;color:#003A55;text-decoration:none;font-size:16px;display:flex;align-items:center;justify-content:center;flex:none" style-hover="background:#F0E8DF;opacity:1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#003A55" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A18 18 0 0 1 3 5a2 2 0 0 1 2-2z"></path></svg>Call</a>
+          <div class="bar-contact">
+            <a class="bar-wa" href="https://wa.me/447902769352?text=Hi%20Pink%27s%20Home%2C%20I%27d%20like%20a%20quote%20for%20" aria-label="WhatsApp Pink's Home for a quote"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"></path></svg></a>
+            <a class="bar-tel" href="tel:07902769352" aria-label="Call Pink's Home on 07902 769352"><span>07902</span> <span>769352</span></a>
+          </div>
           <button onClick="{{ toggleMenu }}" aria-label="Menu" aria-expanded="{{ menuVisible }}" style="width:44px;height:44px;border-radius:999px;border:2px solid #003A55;background:transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer;padding:0">
             <span style="display:block;width:20px;height:2px;background:#003A55"></span>
             <span style="display:block;width:20px;height:2px;background:#003A55"></span>
@@ -517,7 +527,7 @@ class Component extends DCLogic {
   state = { w: typeof window !== 'undefined' ? window.innerWidth : 1280, menu: false, cat: 'homes', job: 0, rev: 0, faq: 0, sent: false };
   videoRef = React.createRef();
   componentDidMount() {
-    this.loadVideo = () => { const el = this.videoRef.current; if (!el || el.getAttribute('src') || window.innerWidth < 768) return false; el.preload = 'auto'; el.src = 'uploads/hero.mp4'; el.load(); return true; };
+    this.loadVideo = () => { const el = this.videoRef.current; const c = navigator.connection; if (!el || el.getAttribute('src') || (c && c.saveData) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false; el.preload = 'auto'; el.src = window.innerWidth < 768 ? 'uploads/hero-mobile.mp4' : 'uploads/hero.mp4'; el.load(); return true; };
     this.onResize = () => { this.setState({ w: window.innerWidth }); if (this.loadVideo()) this.tryPlay(); };
     window.addEventListener('resize', this.onResize);
     const v = this.videoRef.current;
